@@ -4,4 +4,4 @@ Welcome to the testUTMS wiki!
 
 [algolia test](https://algolia.com)
 
-[Local Test](http://localhost:8080/cms/render/default/en/sites/www1/home.html)
+[Testing Enviroment](https://testing-algolia.cloud.jahia.com/)
